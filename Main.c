@@ -1,24 +1,9 @@
 #include <stdio.h>
-
-int main(void)
+void main()
 {
-    int year;
+   short int a = 8;
+   long int b = 10;
+   printf("The size of variable a : %zu\n",sizeof(a));
+   printf("The size of variable b : %zu\n",sizeof(b));
 
- printf("Enter your year here :");
-    scanf("%d", &year);
-
-    if (year % 400 == 0) {
-        printf("Leap year\n");
-    } 
-    else if (year % 100 == 0) {
-        printf("Not a leap year\n");
-    } 
-    else if (year % 4 == 0) {
-        printf("Leap year\n");
-    } 
-    else {
-        printf("Not a leap year\n");
-    }
-
-    return 0;
 }
